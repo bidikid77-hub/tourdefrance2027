@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lịch Tour de France 2027 cho Apple Calendar và iPhone, gồm 21 chặng đua và 3 ngày nghỉ theo lộ trình ban tổ chức.">
+  <title>Lịch Tour de France 2027</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="dates">02–25 tháng 7, 2027</p>
+      <h1>Tour de France <span>2027</span></h1>
+      <p class="subtitle">Lịch đua từ Edinburgh đến Paris</p>
+      <div class="stats">
+        <span><strong>21</strong> chặng</span>
+        <span><strong>3</strong> ngày nghỉ</span>
+        <span><strong>3.479</strong> km*</span>
+      </div>
+      <p class="note">* Cự ly công bố trước khi phê chuẩn.</p>
+    </header>
+
+    <section class="subscribe" aria-labelledby="calendar-title">
+      <div>
+        <h2 id="calendar-title">Đăng ký lịch</h2>
+        <p>Sự kiện cả ngày trên Apple Calendar và iPhone.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="webcal://bidikid77-hub.github.io/tourdefrance2027/tour-de-france-2027.ics">Mở Apple Calendar</a>
+        <a class="button" href="tour-de-france-2027.ics" download>Tải file ICS</a>
+      </div>
+      <div class="feed">
+        <input id="feed" aria-label="Địa chỉ lịch HTTPS" readonly value="https://bidikid77-hub.github.io/tourdefrance2027/tour-de-france-2027.ics">
+        <button id="copy" class="button" type="button">Sao chép link</button>
+      </div>
+      <p id="copy-status" class="note" role="status"></p>
+    </section>
+
+    <section class="schedule" aria-labelledby="route-title">
+      <div class="route-heading">
+        <h2 id="route-title">Lộ trình từng chặng</h2>
+        <a href="https://storage-aso.lequipe.fr/ASO/cycling_tdf/tdf27-aff-400x600-parcours-uk.pdf">Bản đồ ASO (PDF) ↗</a>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Lọc theo loại chặng" hidden>
+        <button type="button" data-type="all" aria-pressed="true">Tất cả</button>
+        <button type="button" data-type="Flat" aria-pressed="false">Đường bằng</button>
+        <button type="button" data-type="Hilly" aria-pressed="false">Đường đồi</button>
+        <button type="button" data-type="Mountain" aria-pressed="false">Leo núi</button>
+        <button type="button" data-type="Individual time-trial" aria-pressed="false">Tính giờ</button>
+        <button type="button" data-type="Rest Day" aria-pressed="false">Ngày nghỉ</button>
+      </div>
+      <p id="schedule-status" role="status" hidden></p>
+      <div id="route"></div>
+      <noscript><p>Bật JavaScript để xem và lọc chặng ngay trên trang. Bạn cũng có thể mở lộ trình chính thức hoặc tải lịch ICS.</p></noscript>
+    </section>
+
+    <footer>
+      <a href="https://www.letour.fr/en/parcours-general">Lộ trình chính thức của ASO</a>
+      <a href="tour-de-france-2027.json">Dữ liệu JSON</a>
+      <a href="https://github.com/bidikid77-hub/tourdefrance2027">Mã nguồn</a>
+    </footer>
+  </main>
+</body>
+</html>

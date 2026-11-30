@@ -1,0 +1,339 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//bidikid77-hub//Tour de France 2027//VI
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tour de France 2027
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VEVENT
+UID:tdf2027-stage-1@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:TDF2027 · 🚴 Chặng 1 · Edinburgh → Carlisle
+DESCRIPTION:Ngày: 02/07/2027\nXuất phát: Edinburgh\nVề đích: Carlis
+ le\nCự ly: 185 km\nLoại chặng: Đường bằng\nTổng độ cao le
+ o: 2.000 m\nNguồn ASO: https://www.letour.fr/en/stage-1\nẢnh bình đ
+ ồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/1/76690/0:0\,1711:110
+ 2-960-0-90/6add8
+URL:https://www.letour.fr/en/stage-1
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-2@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:TDF2027 · 🌄 Chặng 2 · Keswick → Liverpool
+DESCRIPTION:Ngày: 03/07/2027\nXuất phát: Keswick\nVề đích: Liverpoo
+ l\nCự ly: 223 km\nLoại chặng: Đường đồi\nTổng độ cao leo
+ : 3.000 m\nNguồn ASO: https://www.letour.fr/en/stage-2\nẢnh bình đ
+ ồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/2/76704/0:0\,2022:988
+ -960-0-90/3442b
+URL:https://www.letour.fr/en/stage-2
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-3@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:TDF2027 · 🌄 Chặng 3 · Welshpool → Cardiff
+DESCRIPTION:Ngày: 04/07/2027\nXuất phát: Welshpool\nVề đích: Cardif
+ f\nCự ly: 223 km\nLoại chặng: Đường đồi\nTổng độ cao leo
+ : 3.000 m\nNguồn ASO: https://www.letour.fr/en/stage-3\nẢnh bình đ
+ ồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/3/76705/0:0\,2029:115
+ 6-960-0-90/be3a1
+URL:https://www.letour.fr/en/stage-3
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-rest-1@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:TDF2027 · Ngày nghỉ · Cherbourg-en-Cotentin
+DESCRIPTION:Ngày: 05/07/2027\nĐịa điểm nghỉ: Cherbourg-en-Cotentin
+ \nNguồn ASO: https://www.letour.fr/en/parcours-general
+URL:https://www.letour.fr/en/parcours-general
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-4@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:TDF2027 · 🌄 Chặng 4 · Cherbourg-en-Cotentin → Cherbourg-en
+ -Cotentin
+DESCRIPTION:Ngày: 06/07/2027\nXuất phát: Cherbourg-en-Cotentin\nVề đ
+ ích: Cherbourg-en-Cotentin\nCự ly: 171 km\nLoại chặng: Đường đ
+ ồi\nTổng độ cao leo: 2.200 m\nNguồn ASO: https://www.letour.fr/en
+ /stage-4\nẢnh bình đồ: https://img.aso.fr/core_app/img-cycling-tdf-j
+ pg/4/76702/0:0\,1622:921-960-0-90/4ac21
+URL:https://www.letour.fr/en/stage-4
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-5@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:TDF2027 · 🌄 Chặng 5 · Pontorson → Plumelec
+DESCRIPTION:Ngày: 07/07/2027\nXuất phát: Pontorson\nVề đích: Plumel
+ ec\nCự ly: 178 km\nLoại chặng: Đường đồi\nTổng độ cao le
+ o: 1.900 m\nNguồn ASO: https://www.letour.fr/en/stage-5\nẢnh bình đ
+ ồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/5/76707/0:0\,1676:856
+ -960-0-90/65891
+URL:https://www.letour.fr/en/stage-5
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-6@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:TDF2027 · 🌄 Chặng 6 · Vannes → Angers
+DESCRIPTION:Ngày: 08/07/2027\nXuất phát: Vannes\nVề đích: Angers\nC
+ ự ly: 193 km\nLoại chặng: Đường đồi\nTổng độ cao leo: 1.
+ 500 m\nNguồn ASO: https://www.letour.fr/en/stage-6\nẢnh bình đồ: h
+ ttps://img.aso.fr/core_app/img-cycling-tdf-jpg/6/76703/0:0\,1803:612-960-0
+ -90/4c9ec
+URL:https://www.letour.fr/en/stage-6
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-7@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:TDF2027 · ⏱️ Chặng 7 · Blois → Chambord
+DESCRIPTION:Ngày: 09/07/2027\nXuất phát: Blois\nVề đích: Chambord\n
+ Cự ly: 38 km\nLoại chặng: Tính giờ cá nhân\nTổng độ cao le
+ o: 200 m\nNguồn ASO: https://www.letour.fr/en/stage-7\nẢnh bình đồ
+ : https://img.aso.fr/core_app/img-cycling-tdf-jpg/7/76706/0:0\,1177:604-96
+ 0-0-90/7e2a1
+URL:https://www.letour.fr/en/stage-7
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-8@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:TDF2027 · 🌄 Chặng 8 · Bourges → Le Creusot
+DESCRIPTION:Ngày: 10/07/2027\nXuất phát: Bourges\nVề đích: Le Creus
+ ot\nCự ly: 224 km\nLoại chặng: Đường đồi\nTổng độ cao le
+ o: 3.100 m\nNguồn ASO: https://www.letour.fr/en/stage-8\nẢnh bình đ
+ ồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/8/76688/0:0\,2086:124
+ 4-960-0-90/2e170
+URL:https://www.letour.fr/en/stage-8
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-9@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:TDF2027 · ⛰️ Chặng 9 · Villars-les-Dombes Parc des Oiseaux 
+ → Grand Colombier
+DESCRIPTION:Ngày: 11/07/2027\nXuất phát: Villars-les-Dombes Parc des Oi
+ seaux\nVề đích: Grand Colombier\nCự ly: 162 km\nLoại chặng: Leo 
+ núi\nTổng độ cao leo: 3.750 m\nNguồn ASO: https://www.letour.fr/en
+ /stage-9\nẢnh bình đồ: https://img.aso.fr/core_app/img-cycling-tdf-j
+ pg/9/76687/0:0\,785:765-960-0-90/4e4f6
+URL:https://www.letour.fr/en/stage-9
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-rest-2@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:TDF2027 · Ngày nghỉ · Haute-Savoie
+DESCRIPTION:Ngày: 12/07/2027\nĐịa điểm nghỉ: Haute-Savoie\nNguồn
+  ASO: https://www.letour.fr/en/parcours-general
+URL:https://www.letour.fr/en/parcours-general
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-10@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:TDF2027 · ⛰️ Chặng 10 · Annecy → Sallanches
+DESCRIPTION:Ngày: 13/07/2027\nXuất phát: Annecy\nVề đích: Sallanche
+ s\nCự ly: 171 km\nLoại chặng: Leo núi\nTổng độ cao leo: 3.750 
+ m\nNguồn ASO: https://www.letour.fr/en/stage-10\nẢnh bình đồ: http
+ s://img.aso.fr/core_app/img-cycling-tdf-jpg/10/76694/0:0\,818:593-960-0-90
+ /cc97c
+URL:https://www.letour.fr/en/stage-10
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-11@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:TDF2027 · ⛰️ Chặng 11 · Cluses → Les Saisies
+DESCRIPTION:Ngày: 14/07/2027\nXuất phát: Cluses\nVề đích: Les Saisi
+ es\nCự ly: 150 km\nLoại chặng: Leo núi\nTổng độ cao leo: 4.750
+  m\nNguồn ASO: https://www.letour.fr/en/stage-11\nẢnh bình đồ: htt
+ ps://img.aso.fr/core_app/img-cycling-tdf-jpg/11/76692/0:0\,912:590-960-0-9
+ 0/c67b1
+URL:https://www.letour.fr/en/stage-11
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-12@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:TDF2027 · 🚴 Chặng 12 · Chambéry → Valence
+DESCRIPTION:Ngày: 15/07/2027\nXuất phát: Chambéry\nVề đích: Valenc
+ e\nCự ly: 162 km\nLoại chặng: Đường bằng\nTổng độ cao leo
+ : 1.600 m\nNguồn ASO: https://www.letour.fr/en/stage-12\nẢnh bình đ
+ ồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/12/76697/0:0\,1551:78
+ 3-960-0-90/8d5f4
+URL:https://www.letour.fr/en/stage-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-13@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:TDF2027 · 🚴 Chặng 13 · Aubenas → Montpellier
+DESCRIPTION:Ngày: 16/07/2027\nXuất phát: Aubenas\nVề đích: Montpell
+ ier\nCự ly: 164 km\nLoại chặng: Đường bằng\nTổng độ cao l
+ eo: 1.500 m\nNguồn ASO: https://www.letour.fr/en/stage-13\nẢnh bình 
+ đồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/13/76691/0:0\,1564:
+ 694-960-0-90/99373
+URL:https://www.letour.fr/en/stage-13
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-14@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:TDF2027 · ⛰️ Chặng 14 · Montpellier → Mende
+DESCRIPTION:Ngày: 17/07/2027\nXuất phát: Montpellier\nVề đích: Mend
+ e\nCự ly: 199 km\nLoại chặng: Leo núi\nTổng độ cao leo: 4.300 
+ m\nNguồn ASO: https://www.letour.fr/en/stage-14\nẢnh bình đồ: http
+ s://img.aso.fr/core_app/img-cycling-tdf-jpg/et14-pg-sous-reserves/77247/0:
+ 0\,935:543-960-0-90/dbdf9
+URL:https://www.letour.fr/en/stage-14
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-15@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:TDF2027 · 🌄 Chặng 15 · Rodez → Albi
+DESCRIPTION:Ngày: 18/07/2027\nXuất phát: Rodez\nVề đích: Albi\nCự
+  ly: 169 km\nLoại chặng: Đường đồi\nTổng độ cao leo: 2.500
+  m\nNguồn ASO: https://www.letour.fr/en/stage-15\nẢnh bình đồ: htt
+ ps://img.aso.fr/core_app/img-cycling-tdf-jpg/et15-pg-sous-reserves/77245/0
+ :0\,801:441-960-0-90/74b27
+URL:https://www.letour.fr/en/stage-15
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-rest-3@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:TDF2027 · Ngày nghỉ · Toulouse
+DESCRIPTION:Ngày: 19/07/2027\nĐịa điểm nghỉ: Toulouse\nNguồn ASO
+ : https://www.letour.fr/en/parcours-general
+URL:https://www.letour.fr/en/parcours-general
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-16@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:TDF2027 · ⏱️ Chặng 16 · Toulouse → Toulouse
+DESCRIPTION:Ngày: 20/07/2027\nXuất phát: Toulouse\nVề đích: Toulous
+ e\nCự ly: 33 km\nLoại chặng: Tính giờ cá nhân\nTổng độ cao
+  leo: 200 m\nNguồn ASO: https://www.letour.fr/en/stage-16\nẢnh bình 
+ đồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/16/76693/0:0\,519:4
+ 24-960-0-90/393d7
+URL:https://www.letour.fr/en/stage-16
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-17@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:TDF2027 · 🚴 Chặng 17 · Muret → Pau
+DESCRIPTION:Ngày: 21/07/2027\nXuất phát: Muret\nVề đích: Pau\nCự 
+ ly: 186 km\nLoại chặng: Đường bằng\nTổng độ cao leo: 2.000 
+ m\nNguồn ASO: https://www.letour.fr/en/stage-17\nẢnh bình đồ: http
+ s://img.aso.fr/core_app/img-cycling-tdf-jpg/17/76695/0:0\,1743:681-960-0-9
+ 0/0af26
+URL:https://www.letour.fr/en/stage-17
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-18@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:TDF2027 · ⛰️ Chặng 18 · Pau → Saint-Lary-Soulan Col du Po
+ rtet
+DESCRIPTION:Ngày: 22/07/2027\nXuất phát: Pau\nVề đích: Saint-Lary-S
+ oulan Col du Portet\nCự ly: 174 km\nLoại chặng: Leo núi\nTổng đ
+ ộ cao leo: 5.400 m\nNguồn ASO: https://www.letour.fr/en/stage-18\nẢn
+ h bình đồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/18/76698/0:
+ 0\,832:778-960-0-90/1c2a7
+URL:https://www.letour.fr/en/stage-18
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-19@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:TDF2027 · ⛰️ Chặng 19 · Hasparren → Laruns
+DESCRIPTION:Ngày: 23/07/2027\nXuất phát: Hasparren\nVề đích: Laruns
+ \nCự ly: 160 km\nLoại chặng: Leo núi\nTổng độ cao leo: 4.300 m
+ \nNguồn ASO: https://www.letour.fr/en/stage-19\nẢnh bình đồ: https
+ ://img.aso.fr/core_app/img-cycling-tdf-jpg/19/76701/0:0\,774:547-960-0-90/
+ 58cb7
+URL:https://www.letour.fr/en/stage-19
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-20@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:TDF2027 · 🚴 Chặng 20 · Maubourguet → Libourne
+DESCRIPTION:Ngày: 24/07/2027\nXuất phát: Maubourguet\nVề đích: Libo
+ urne\nCự ly: 198 km\nLoại chặng: Đường bằng\nTổng độ cao 
+ leo: 1.700 m\nNguồn ASO: https://www.letour.fr/en/stage-20\nẢnh bình 
+ đồ: https://img.aso.fr/core_app/img-cycling-tdf-jpg/20/76700/0:0\,926:3
+ 76-960-0-90/56186
+URL:https://www.letour.fr/en/stage-20
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:tdf2027-stage-21@bidikid77-hub.github.io
+DTSTAMP:20261130T041148Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:TDF2027 · 🚴 Chặng 21 · Saint-Quentin-en-Yvelines → Paris C
+ hamps-Élysées
+DESCRIPTION:Ngày: 25/07/2027\nXuất phát: Saint-Quentin-en-Yvelines\nV
+ ề đích: Paris Champs-Élysées\nCự ly: 116 km\nLoại chặng: Đư
+ ờng bằng\nTổng độ cao leo: 800 m\nNguồn ASO: https://www.letour
+ .fr/en/stage-21\nẢnh bình đồ: https://img.aso.fr/core_app/img-cyclin
+ g-tdf-jpg/et21-pg-sous-reserves/77246/0:0\,994:524-960-0-90/3d5e2
+URL:https://www.letour.fr/en/stage-21
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
